@@ -1,0 +1,302 @@
+{
+  "tool": "frigga.code0",
+  "version": "2.3.9",
+  "scope": "Local VS Code extension indexer, committed Git snapshots. Only counts, project paths, and route metadata are included.",
+  "runs": [
+    {
+      "name": "api-review",
+      "fileCount": 15,
+      "symbolCount": 10,
+      "truncated": false,
+      "edgeCount": 26,
+      "edgesResolved": 9,
+      "edgesExternal": 17,
+      "edgesUnresolved": 0,
+      "routeCount": 5,
+      "httpCallCount": 13,
+      "tableCount": 0,
+      "dbAccessCount": 0,
+      "serviceRefCount": 0,
+      "addressVarCount": 1,
+      "queueRefCount": 0,
+      "commit": "9695a160fc7ea187354a37ad1fa83adf74b36ef0",
+      "format": 7,
+      "parsedFiles": 15,
+      "replayedFiles": 0
+    },
+    {
+      "name": "form-review",
+      "fileCount": 22,
+      "symbolCount": 22,
+      "truncated": false,
+      "edgeCount": 38,
+      "edgesResolved": 11,
+      "edgesExternal": 25,
+      "edgesUnresolved": 2,
+      "routeCount": 5,
+      "httpCallCount": 14,
+      "tableCount": 0,
+      "dbAccessCount": 0,
+      "serviceRefCount": 0,
+      "addressVarCount": 1,
+      "queueRefCount": 0,
+      "commit": "4099c8341250861ed19d8ed106ccc0c08f70a508",
+      "format": 7,
+      "parsedFiles": 10,
+      "replayedFiles": 12
+    },
+    {
+      "name": "client-review",
+      "fileCount": 29,
+      "symbolCount": 37,
+      "truncated": false,
+      "edgeCount": 67,
+      "edgesResolved": 34,
+      "edgesExternal": 33,
+      "edgesUnresolved": 0,
+      "routeCount": 5,
+      "httpCallCount": 15,
+      "tableCount": 0,
+      "dbAccessCount": 0,
+      "serviceRefCount": 0,
+      "addressVarCount": 1,
+      "queueRefCount": 0,
+      "commit": "9da6211e193d443e690803ca32bb5e933d4e4e3d",
+      "format": 7,
+      "parsedFiles": 14,
+      "replayedFiles": 15
+    },
+    {
+      "name": "storage-review",
+      "fileCount": 32,
+      "symbolCount": 37,
+      "truncated": false,
+      "edgeCount": 74,
+      "edgesResolved": 37,
+      "edgesExternal": 37,
+      "edgesUnresolved": 0,
+      "routeCount": 5,
+      "httpCallCount": 15,
+      "tableCount": 0,
+      "dbAccessCount": 0,
+      "serviceRefCount": 0,
+      "addressVarCount": 1,
+      "queueRefCount": 0,
+      "commit": "be5698e89d7d28d5e33abdac1a0134df005cf11b",
+      "format": 7,
+      "parsedFiles": 4,
+      "replayedFiles": 28
+    },
+    {
+      "name": "final-review",
+      "fileCount": 34,
+      "symbolCount": 38,
+      "truncated": false,
+      "edgeCount": 76,
+      "edgesResolved": 39,
+      "edgesExternal": 37,
+      "edgesUnresolved": 0,
+      "routeCount": 5,
+      "httpCallCount": 15,
+      "tableCount": 0,
+      "dbAccessCount": 0,
+      "serviceRefCount": 0,
+      "addressVarCount": 1,
+      "queueRefCount": 0,
+      "commit": "2061bda950eaa246e6a7c6570bf0598303cd065c",
+      "format": 7,
+      "parsedFiles": 6,
+      "replayedFiles": 28
+    }
+  ],
+  "finalRouterPaths": [
+    {
+      "method": "GET",
+      "path": "/",
+      "file": "server/app.js",
+      "line": 52
+    },
+    {
+      "method": "GET",
+      "path": "/:id",
+      "file": "server/app.js",
+      "line": 56
+    },
+    {
+      "method": "POST",
+      "path": "/",
+      "file": "server/app.js",
+      "line": 62
+    },
+    {
+      "method": "PATCH",
+      "path": "/:id",
+      "file": "server/app.js",
+      "line": 82
+    },
+    {
+      "method": "DELETE",
+      "path": "/:id",
+      "file": "server/app.js",
+      "line": 92
+    }
+  ],
+  "finalLocalImports": [
+    {
+      "src_file": "client/src/App.jsx",
+      "dst_file": "client/src/components/Board.jsx"
+    },
+    {
+      "src_file": "client/src/App.jsx",
+      "dst_file": "client/src/components/Header.jsx"
+    },
+    {
+      "src_file": "client/src/App.jsx",
+      "dst_file": "client/src/components/JobForm.jsx"
+    },
+    {
+      "src_file": "client/src/App.jsx",
+      "dst_file": "client/src/components/Primitives.jsx"
+    },
+    {
+      "src_file": "client/src/App.jsx",
+      "dst_file": "client/src/components/Toolbar.jsx"
+    },
+    {
+      "src_file": "client/src/App.jsx",
+      "dst_file": "client/src/jobApi.js"
+    },
+    {
+      "src_file": "client/src/App.jsx",
+      "dst_file": "client/src/jobs.js"
+    },
+    {
+      "src_file": "client/src/App.jsx",
+      "dst_file": "shared/application.js"
+    },
+    {
+      "src_file": "client/src/components/Board.jsx",
+      "dst_file": "client/src/components/Brand.jsx"
+    },
+    {
+      "src_file": "client/src/components/Board.jsx",
+      "dst_file": "client/src/components/Primitives.jsx"
+    },
+    {
+      "src_file": "client/src/components/Board.jsx",
+      "dst_file": "client/src/jobs.js"
+    },
+    {
+      "src_file": "client/src/components/Board.jsx",
+      "dst_file": "shared/application.js"
+    },
+    {
+      "src_file": "client/src/components/Header.jsx",
+      "dst_file": "client/src/jobs.js"
+    },
+    {
+      "src_file": "client/src/components/Header.jsx",
+      "dst_file": "client/src/mark.svg"
+    },
+    {
+      "src_file": "client/src/components/JobForm.jsx",
+      "dst_file": "client/src/components/Primitives.jsx"
+    },
+    {
+      "src_file": "client/src/components/JobForm.jsx",
+      "dst_file": "shared/application.js"
+    },
+    {
+      "src_file": "client/src/components/Toolbar.jsx",
+      "dst_file": "client/src/components/Primitives.jsx"
+    },
+    {
+      "src_file": "client/src/components/Toolbar.jsx",
+      "dst_file": "client/src/jobs.js"
+    },
+    {
+      "src_file": "client/src/components/Toolbar.jsx",
+      "dst_file": "shared/application.js"
+    },
+    {
+      "src_file": "client/src/demo.js",
+      "dst_file": "shared/samples.js"
+    },
+    {
+      "src_file": "client/src/main.jsx",
+      "dst_file": "client/src/App.jsx"
+    },
+    {
+      "src_file": "client/src/main.jsx",
+      "dst_file": "client/src/styles.css"
+    },
+    {
+      "src_file": "server/app.js",
+      "dst_file": "shared/application.js"
+    },
+    {
+      "src_file": "server/index.js",
+      "dst_file": "server/app.js"
+    },
+    {
+      "src_file": "server/index.js",
+      "dst_file": "server/database.js"
+    },
+    {
+      "src_file": "server/seed.js",
+      "dst_file": "server/database.js"
+    },
+    {
+      "src_file": "server/seed.js",
+      "dst_file": "server/seedData.js"
+    },
+    {
+      "src_file": "server/seedData.js",
+      "dst_file": "shared/samples.js"
+    },
+    {
+      "src_file": "shared/samples.js",
+      "dst_file": "shared/application.js"
+    },
+    {
+      "src_file": "tests/api.test.js",
+      "dst_file": "server/app.js"
+    },
+    {
+      "src_file": "tests/api.test.js",
+      "dst_file": "server/seedData.js"
+    },
+    {
+      "src_file": "tests/api.test.js",
+      "dst_file": "tests/mongo.js"
+    },
+    {
+      "src_file": "tests/jobs.test.js",
+      "dst_file": "client/src/jobs.js"
+    },
+    {
+      "src_file": "tests/jobs.test.js",
+      "dst_file": "shared/application.js"
+    },
+    {
+      "src_file": "tests/jobs.test.js",
+      "dst_file": "shared/samples.js"
+    },
+    {
+      "src_file": "tests/mongo.js",
+      "dst_file": "server/database.js"
+    },
+    {
+      "src_file": "tests/serve.js",
+      "dst_file": "server/app.js"
+    },
+    {
+      "src_file": "tests/serve.js",
+      "dst_file": "shared/samples.js"
+    },
+    {
+      "src_file": "tests/serve.js",
+      "dst_file": "tests/mongo.js"
+    }
+  ]
+}
