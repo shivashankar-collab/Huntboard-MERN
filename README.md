@@ -2,6 +2,10 @@
 
 Huntboard is a single-user MERN application for managing a job search. It keeps a role, the original posting, interview notes and the next follow-up date together. A candidate can see what needs attention today without maintaining a separate calendar or spreadsheet.
 
+[Download the interactive demo](https://github.com/shivashankar-collab/Huntboard-MERN/raw/refs/heads/main/docs/Huntboard-Demo.html) · [Run the full application](#run-the-full-application) · [View test runs](https://github.com/shivashankar-collab/Huntboard-MERN/actions/workflows/test.yml)
+
+Open the downloaded HTML file in your browser. It uses sample data and resets when you reload.
+
 ![Huntboard showing 12 fictional jobs in Saved, Applied, Interview and Offer](docs/board.png)
 
 ## Try it
@@ -42,7 +46,7 @@ Open [http://127.0.0.1:4000](http://127.0.0.1:4000). The API is also available a
 
 ### Standalone demonstration
 
-After `npm ci`, run `npm run demo` and open `demo/index.html` directly in a browser. This single-file build uses the same React views with fictional data held in memory. Reloading resets it. The normal development and production builds always use the Express API and MongoDB.
+The [prebuilt demo](docs/Huntboard-Demo.html) works offline. To build it from source after `npm ci`, run `npm run demo` and open `demo/index.html` directly in a browser. This single-file build uses the same React views with fictional data held in memory. Reloading resets it. The normal development and production builds always use the Express API and MongoDB.
 
 ## Architecture
 
@@ -55,7 +59,7 @@ After `npm ci`, run `npm run demo` and open `demo/index.html` directly in a brow
 | `server/database.js` and `index.js` | Native MongoDB driver, index setup, startup and shutdown |
 | `tests/` | Node test runner, Supertest, isolated MongoDB and Playwright browser workflows |
 
-Vite bundles the frontend. Inter, Lucide and Simple Icons ship locally. The sample company marks identify fictional examples. Other companies get an initial.
+Vite bundles the frontend. Inter, Lucide and Simple Icons ship locally. The sample company marks identify fictional examples. Other companies get an initial. See the [third-party notices](docs/THIRD-PARTY-NOTICES.txt) for the packaged demo.
 
 ### How a move is saved
 
